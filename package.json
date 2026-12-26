@@ -1,0 +1,8 @@
+{
+  "name": "renewal-ready",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Free, local-first cyber insurance renewal tracker with evidence and a risk register",
+  "license": "MIT",
+  "scripts": { "test": "node --test tests/*.test.js" }
+}

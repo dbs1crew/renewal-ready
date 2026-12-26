@@ -1,0 +1,5 @@
+ref,category,question,proof
+1a,Access,"Do you require MFA for all remote access, including vendors?",VPN settings
+1b,Access,Do you require MFA for all privileged accounts?,Admin MFA report
+2a,Backups,"Are backups encrypted, tested and kept separate from the network?",Restore test record
+3a,Payments,Do you confirm changes to supplier bank details by phone?,Call-back log
