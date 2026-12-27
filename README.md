@@ -4,6 +4,8 @@ A free tracker for cyber insurance renewals. It turns the insurer's questionnair
 
 It runs in your browser. There is no account, server, tracking or network connection, so your security answers stay on your device.
 
+**[Try it live](https://dbs1crew.github.io/renewal-ready/)**
+
 ## Why
 
 A "Yes" on an insurance application is only as good as the proof behind it. Renewal Ready counts an answer as done only when current proof supports it, and warns you when that proof will expire before the renewal date.
